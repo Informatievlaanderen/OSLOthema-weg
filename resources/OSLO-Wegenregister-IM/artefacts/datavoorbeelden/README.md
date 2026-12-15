@@ -16,7 +16,7 @@
 - wkt/gml bij Geometrie kunnen 0...* zijn (afhankelijk van coordinaatsysteem)
 
 ### Identificator
-- gestructueerdeIdentificator attribuut
+- gestructureerdeIdentificator attribuut
 
 ### GestructeerdeIdentificator
 - Toegevoegd

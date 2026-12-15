@@ -3,7 +3,7 @@
   "@type": "Ongelijkgrondsekruising",
   "identificator": {
     "@type": "Identificator",
-    "gestructueerdeIdentificator": {
+    "gestructureerdeIdentificator": {
         "@type": "GestructureerdeIdentificator", 
         "naamruimte": "https://data.vlaanderen.be/id/ongelijkgrondsekruising",
         "lokaleIdentificator": "643556",
