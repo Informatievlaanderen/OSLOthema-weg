@@ -17,8 +17,12 @@
         { "@value": "<gml:LineString srsName=\"http://www.opengis.net/def/crs/EPSG/0/31370\" xmlns:gml=\"http://www.opengis.net/gml/3.2\"><gml:posList>243234.89299999920 160239.38300000131 243245.99499999729 160238.79899999869 243261.35999999940 160239.00000000000 243279.01600000259 160244.15700000149</gml:posList></gml:LineString>" }
     ],
     "inwinning": {
+      "@type": "Inwinning",
+      "methode": {
         "@id": "http://data.vlaanderen.be/id/concept/inwinning/ingemeten",
+        "@type": "Concept",
         "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
+      }
     }
   },
   "beginknoop": {
