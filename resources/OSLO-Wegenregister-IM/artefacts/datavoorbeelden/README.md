@@ -18,7 +18,7 @@
 ### Identificator
 - gestructureerdeIdentificator attribuut
 
-### GestructeerdeIdentificator
+### GestructureerdeIdentificator
 - Toegevoegd
 
 ### Wegknoop

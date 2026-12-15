@@ -283,7 +283,7 @@
       "eigenschap": {
         "@type": "RichtingVerkeer",
         "verkeerstype": {
-          "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/auto",
+          "@id": "https://data.vlaanderen.be/id/concept/Verkeerstype/auto",
           "@type": "Concept",
           "code": "auto",
           "voorkeursnaam": { "@value": "Auto", "@language": "nl" }
@@ -311,7 +311,7 @@
       "eigenschap": {
         "@type": "RichtingVerkeer",
         "verkeerstype": {
-          "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/fiets",
+          "@id": "https://data.vlaanderen.be/id/concept/Verkeerstype/fiets",
           "@type": "Concept",
           "code": "fiets",
           "voorkeursnaam": { "@value": "Fiets", "@language": "nl" }
@@ -339,7 +339,7 @@
       "eigenschap": {
         "@type": "RichtingVerkeer",
         "verkeerstype": {
-          "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/voetganger",
+          "@id": "https://data.vlaanderen.be/id/concept/Verkeerstype/voetganger",
           "@type": "Concept",
           "code": "voetganger",
           "voorkeursnaam": { "@value": "Voetganger", "@language": "nl" }
@@ -353,7 +353,7 @@
       }
     }
   ],
-  "inLinkSet": [
+  "linkset": [
     {
         "@type": "EuropeseWeg",
         "europeesWegnummer": "E40"
@@ -363,7 +363,7 @@
         "nationaleCode": "N180"
     }
   ],
-  "kruist": [
+  "kruising": [
     {
         "@id": "https://data.vlaanderen.be/id/gelijkgrondsekruising/2344",
         "@type": "GelijksgrondseKruising",

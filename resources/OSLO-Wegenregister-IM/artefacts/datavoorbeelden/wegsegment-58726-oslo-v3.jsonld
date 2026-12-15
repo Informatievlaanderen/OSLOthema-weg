@@ -56,15 +56,15 @@
         "waarde": 212.75,
         "eenheid": "qudt:M"
       },
+      "toepassingsRichting": {
+        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+        "@type": "Concept",
+        "code": "beide",
+        "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
+      },
       "eigenschap": {
         "@type": "Straatnaam",
         "straatnaam": { "@value": "Kasteeldreef", "@language": "nl" },
-        "toepassingsRichting": {
-            "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
-            "@type": "Concept",
-            "code": "beide",
-            "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
-        },
         "identificator": {
           "@type": "Identificator",
           "identificator": "117349"
