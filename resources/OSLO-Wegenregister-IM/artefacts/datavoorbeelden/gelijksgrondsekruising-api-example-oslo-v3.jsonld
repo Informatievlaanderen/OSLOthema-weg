@@ -1,6 +1,6 @@
 {
   "@id": "https://data.vlaanderen.be/id/gelijkgrondsekruising/643556",
-  "@type": "Gelijkgrondsekruising",
+  "@type": "GelijkgrondseKruising",
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {

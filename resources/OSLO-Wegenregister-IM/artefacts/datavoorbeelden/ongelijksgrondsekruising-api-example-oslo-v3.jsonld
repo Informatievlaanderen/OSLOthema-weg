@@ -1,6 +1,6 @@
 {
   "@id": "https://data.vlaanderen.be/id/ongelijkgrondsekruising/643556",
-  "@type": "Ongelijkgrondsekruising",
+  "@type": "OngelijkgrondseKruising",
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {
