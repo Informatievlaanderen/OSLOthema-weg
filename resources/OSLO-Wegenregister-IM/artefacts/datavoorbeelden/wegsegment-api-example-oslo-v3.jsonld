@@ -4,7 +4,7 @@
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {
-        "@type": "GestructureerdeIdentificator", 
+        "@type": "GestructureerdeIdentificator",
         "naamruimte": "https://data.vlaanderen.be/id/wegsegment",
         "lokaleIdentificator": "51613",
         "versieIdentificator": "2026-09-27T13:46:14+02:00"
@@ -16,7 +16,7 @@
         { "@value": "<gml:LineString srsName=\"http://www.opengis.net/def/crs/EPSG/0/3812\" xmlns:gml=\"http://www.opengis.net/gml/3.2\"><gml:posList>743235.05130684958 660250.92288753856 743246.15336978855 660250.34005033504 743261.51832611125 660250.54264300503 743279.17363676103 660255.70139220916</gml:posList></gml:LineString>" },
         { "@value": "<gml:LineString srsName=\"http://www.opengis.net/def/crs/EPSG/0/31370\" xmlns:gml=\"http://www.opengis.net/gml/3.2\"><gml:posList>243234.89299999920 160239.38300000131 243245.99499999729 160238.79899999869 243261.35999999940 160239.00000000000 243279.01600000259 160244.15700000149</gml:posList></gml:LineString>" }
     ],
-    "inwinning": { 
+    "inwinning": {
         "@id": "http://data.vlaanderen.be/id/concept/inwinning/ingemeten",
         "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
     }
@@ -26,7 +26,7 @@
     "@type": "Wegknoop",
     "identificator": {
         "@type": "Identificator",
-        "identificator": "287335" 
+        "identificator": "287335"
     },
     "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/wegknopen/287335"
   },
@@ -182,7 +182,7 @@
       },
       "eigenschap": {
         "@type": "Toegangsbeperking",
-        "beperking": {
+        "type": {
           "@id": "https://data.vlaanderen.be/id/concept/Toegangsbeperkingtype/openbareWeg",
           "@type": "Concept",
           "code": "openbareWeg",
@@ -278,7 +278,7 @@
       },
       "eigenschap": {
         "@type": "RichtingVerkeer",
-        "voertuigType": {
+        "verkeerstype": {
           "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/auto",
           "@type": "Concept",
           "code": "auto",
@@ -306,7 +306,7 @@
       },
       "eigenschap": {
         "@type": "RichtingVerkeer",
-        "voertuigType": {
+        "verkeerstype": {
           "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/fiets",
           "@type": "Concept",
           "code": "fiets",
@@ -334,7 +334,7 @@
       },
       "eigenschap": {
         "@type": "RichtingVerkeer",
-        "voertuigType": {
+        "verkeerstype": {
           "@id": "https://data.vlaanderen.be/id/concept/Voertuigtype/voetganger",
           "@type": "Concept",
           "code": "voetganger",

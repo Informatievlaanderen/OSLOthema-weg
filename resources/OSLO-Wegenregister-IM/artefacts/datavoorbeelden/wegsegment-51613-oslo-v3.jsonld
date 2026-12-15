@@ -4,7 +4,7 @@
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {
-        "@type": "GestructureerdeIdentificator", 
+        "@type": "GestructureerdeIdentificator",
         "naamruimte": "https://data.vlaanderen.be/id/wegsegment",
         "lokaleIdentificator": "51613",
         "versieIdentificator": "2026-09-27T13:46:14+02:00"
@@ -16,7 +16,7 @@
         { "@value": "<gml:LineString srsName=\"http://www.opengis.net/def/crs/EPSG/0/3812\" xmlns:gml=\"http://www.opengis.net/gml/3.2\"><gml:posList>735250.57 691821.11 735242.73 691770.76</gml:posList></gml:LineString>" },
         { "@value": "<gml:LineString srsName=\"http://www.opengis.net/def/crs/EPSG/0/31370\" xmlns:gml=\"http://www.opengis.net/gml/3.2\"><gml:posList>235254.09300000221 191810.58900000149 235246.25100000200 191760.23400000110</gml:posList></gml:LineString>" }
     ],
-    "inwinning": { 
+    "inwinning": {
         "@id": "http://data.vlaanderen.be/id/concept/inwinning/ingemeten",
         "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
     }
@@ -26,7 +26,7 @@
     "@type": "Wegknoop",
     "identificator": {
         "@type": "Identificator",
-        "identificator": "103225" 
+        "identificator": "103225"
     },
     "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/wegknopen/103225"
   },
