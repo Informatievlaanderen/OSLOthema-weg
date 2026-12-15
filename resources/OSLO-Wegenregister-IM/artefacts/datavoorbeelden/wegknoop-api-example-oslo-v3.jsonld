@@ -27,7 +27,7 @@
     {
         "@id": "https://data.vlaanderen.be/id/wegsegment/51613",
         "@type": "Wegsegment",
-        "indentificator": {
+        "identificator": {
             "@type": "Identificator",
             "identificator": "51613"
         },
@@ -36,7 +36,7 @@
     {
         "@id": "https://data.vlaanderen.be/id/wegsegment/89134",
         "@type": "Wegsegment",
-        "indentificator": {
+        "identificator": {
             "@type": "Identificator",
             "identificator": "89134"
         },
