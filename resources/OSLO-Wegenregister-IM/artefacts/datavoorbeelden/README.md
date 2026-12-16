@@ -3,8 +3,8 @@
 ## Aanpassingen model
 
 ### Wegsegment
-- `inLinkset` attribuut toegevoegd om te koppelen met EuropeseWeg en Weg
-- `kruist` attribuut toegevoegd om kruisingen mee te koppelen, inverse van `kruisingVan`
+- `linkset` attribuut toegevoegd om te koppelen met EuropeseWeg en Weg
+- `kruising` attribuut toegevoegd om kruisingen mee te koppelen, inverse van `kruisingVan`
 - `detail` attribuut nodig om API response te linken bij die referentie naar wegsegmenten, niet toegevoegd.
 - `type` attribuut nodig om aan te geven of het segment boven of onder kruist met een ander segment bij een ongelijksgrondsekruising. Niet toegevoegd.
 
@@ -35,7 +35,7 @@ Subklasse 'Grensknoop' toegevoegd maar lijkt me niet correct eerder codelijst?
 `https://api.basisregisters.staging-vlaanderen.be/v3/wegsegmenten/51613`
 
 - Identificator voorzien van `@type`.
-- GestructeerdeIdentificator object correct gebruikt.
+- GestructureerdeIdentificator object correct gebruikt.
 - `@id` met URI wegsegment naar de root gebracht omdat dit in Linked Data de URI is van het hele object.
 - `wegsegmentGeometrie` -> `geometriemiddelijn` label aangepast
 - `geometrieMethode` -> samengevoegd bij geometrie.
