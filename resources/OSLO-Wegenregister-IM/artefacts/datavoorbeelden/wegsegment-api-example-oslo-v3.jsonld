@@ -22,7 +22,8 @@
       "methode": {
         "@id": "https://data.vlaanderen.be/id/concept/Inwinningsmethode/ingemeten",
         "@type": "Concept",
-        "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
+        "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" },
+        "code": "ingemeten"
       }
     }
   },
@@ -58,10 +59,10 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/links",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/rechts",
         "@type": "Concept",
-        "code": "links",
-        "voorkeursnaam": { "@value": "Links", "@language": "nl" }
+        "code": "rechts",
+        "voorkeursnaam": { "@value": "Rechts", "@language": "nl" }
       },
       "eigenschap": {
         "@type": "Straatnaam",
@@ -86,10 +87,10 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/rechts",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/links",
         "@type": "Concept",
-        "code": "rechts",
-        "voorkeursnaam": { "@value": "Rechts", "@language": "nl" }
+        "code": "links",
+        "voorkeursnaam": { "@value": "Links", "@language": "nl" }
       },
       "eigenschap": {
         "@type": "Straatnaam",
@@ -105,12 +106,12 @@
       "@type": "LineaireReferentie",
       "vanPositie": {
         "@type": "KwantitatieveWaarde",
-        "waarde": 0.0,
+        "waarde": 10.0,
         "eenheid": "qudt:M"
       },
       "totPositie": {
         "@type": "KwantitatieveWaarde",
-        "waarde": 10.0,
+        "waarde": 44.88,
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
@@ -138,7 +139,7 @@
       },
       "totPositie": {
         "@type": "KwantitatieveWaarde",
-        "waarde": 212.75,
+        "waarde": 44.88,
         "eenheid": "qudt:M"
       },
       "eigenschap": {

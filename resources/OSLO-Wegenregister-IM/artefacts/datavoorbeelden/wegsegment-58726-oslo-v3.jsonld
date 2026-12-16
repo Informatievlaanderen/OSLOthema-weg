@@ -22,7 +22,8 @@
       "methode": {
         "@id": "https://data.vlaanderen.be/id/concept/Inwinningsmethode/ingemeten",
         "@type": "Concept",
-        "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
+        "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" },
+        "code": "ingemeten"
       }
     }
   },
