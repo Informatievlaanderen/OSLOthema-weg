@@ -51,7 +51,7 @@
       "type": {
         "@id": "https://data.vlaanderen.be/id/concept/Connectietype/grens",
         "@type": "Concept",
-        "voorkeursnaam": "Grens"
+        "voorkeursnaam": "Grens",
         "code": "grens"
       }
     }
