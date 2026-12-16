@@ -19,7 +19,7 @@
     "inwinning": {
       "@type": "Inwinning",
       "methode": {
-        "@id": "http://data.vlaanderen.be/id/concept/inwinning/ingemeten",
+        "@id": "http://data.vlaanderen.be/id/concept/Inwinningsmethode/ingemeten",
         "@type": "Concept",
         "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
       }
@@ -237,9 +237,9 @@
         "eenheid": "qudt:M"
       },
       "eigenschap": {
-        "@type": "Wegcategorie",
+        "@type": "Wegcategorietype",
         "categorie": {
-          "@id": "https://data.vlaanderen.be/id/concept/Wegcategorie/regionaleWeg",
+          "@id": "https://data.vlaanderen.be/id/concept/Wegcategorietype/regionaleWeg",
           "@type": "Concept",
           "code": "regionaleWeg",
           "voorkeursnaam": { "@value": "Regionale weg", "@language": "nl" }
@@ -259,9 +259,9 @@
         "eenheid": "qudt:M"
       },
       "eigenschap": {
-        "@type": "Wegverharding",
+        "@type": "Wegverhardingtype",
         "wegverharding": {
-          "@id": "https://data.vlaanderen.be/id/concept/WegverhardingType/verhard",
+          "@id": "https://data.vlaanderen.be/id/concept/Wegverhardingtype/verhard",
           "@type": "Concept",
           "code": "verhard",
           "voorkeursnaam": { "@value": "Verhard", "@language": "nl" }

@@ -19,7 +19,7 @@
     "inwinning": {
       "@type": "Inwinning",
       "methode": {
-        "@id": "http://data.vlaanderen.be/id/concept/inwinning/ingemeten",
+        "@id": "http://data.vlaanderen.be/id/concept/Inwinningsmethode/ingemeten",
         "@type": "Concept",
         "voorkeursnaam": { "@value": "ingemeten", "@language": "nl" }
       }
