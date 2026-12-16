@@ -22,10 +22,10 @@
       "@id": "https://data.vlaanderen.be/id/wegsegment/51613",
       "@type": "Wegsegment",
       "type": {
-        "@id": "https://data.vlaanderen.be/id/concept/Kruisingstype/boven",
+        "@id": "https://data.vlaanderen.be/id/concept/Kruisingstype/onder",
         "@type": "Concept",
-        "code": "boven",
-        "voorkeursnaam": { "@value": "Boven", "@language": "nl" }
+        "code": "onder",
+        "voorkeursnaam": { "@value": "Onder", "@language": "nl" }
       },
       "identificator": {
         "@type": "Identificator",
@@ -37,10 +37,10 @@
       "@id": "https://data.vlaanderen.be/id/wegsegment/89134",
       "@type": "Wegsegment",
       "type": {
-        "@id": "https://data.vlaanderen.be/id/concept/Kruisingstype/onder",
+        "@id": "https://data.vlaanderen.be/id/concept/Kruisingstype/boven",
         "@type": "Concept",
-        "code": "onder",
-        "voorkeursnaam": { "@value": "Onder", "@language": "nl" }
+        "code": "boven",
+        "voorkeursnaam": { "@value": "Boven", "@language": "nl" }
       },
       "identificator": {
         "@type": "Identificator",
