@@ -57,7 +57,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/beide",
         "@type": "Concept",
         "code": "beide",
         "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
@@ -85,7 +85,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/beide",
         "@type": "Concept",
         "code": "beide",
         "voorkeursnaam": { "@value": "Beide", "@language": "nl" }

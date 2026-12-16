@@ -57,7 +57,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/links",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/links",
         "@type": "Concept",
         "code": "links",
         "voorkeursnaam": { "@value": "Links", "@language": "nl" }
@@ -85,7 +85,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/rechts",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/rechts",
         "@type": "Concept",
         "code": "rechts",
         "voorkeursnaam": { "@value": "Rechts", "@language": "nl" }
@@ -113,7 +113,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/beide",
         "@type": "Concept",
         "code": "beide",
         "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
@@ -207,7 +207,7 @@
         "eenheid": "qudt:M"
       },
       "toepassingsRichting": {
-        "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+        "@id": "https://data.vlaanderen.be/id/concept/Kanttype/beide",
         "@type": "Concept",
         "code": "beide",
         "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
@@ -289,7 +289,7 @@
           "voorkeursnaam": { "@value": "Auto", "@language": "nl" }
         },
         "richting": {
-          "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/heen",
+          "@id": "https://data.vlaanderen.be/id/concept/Richtingtype/heen",
           "@type": "Concept",
           "code": "heen",
           "voorkeursnaam": { "@value": "Heen", "@language": "nl" }
@@ -317,7 +317,7 @@
           "voorkeursnaam": { "@value": "Fiets", "@language": "nl" }
         },
         "richting": {
-          "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/beide",
+          "@id": "https://data.vlaanderen.be/id/concept/Richtingtype/beide",
           "@type": "Concept",
           "code": "beide",
           "voorkeursnaam": { "@value": "Beide", "@language": "nl" }
@@ -345,7 +345,7 @@
           "voorkeursnaam": { "@value": "Voetganger", "@language": "nl" }
         },
         "richting": {
-          "@id": "https://data.vlaanderen.be/id/concept/Linkrichtingtype/geen",
+          "@id": "https://data.vlaanderen.be/id/concept/Richtingtype/geen",
           "@type": "Concept",
           "code": "geen",
           "voorkeursnaam": { "@value": "Geen", "@language": "nl" }
