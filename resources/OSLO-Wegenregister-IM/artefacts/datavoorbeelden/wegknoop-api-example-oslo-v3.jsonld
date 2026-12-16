@@ -49,9 +49,10 @@
     {
       "@type": "Connectie",
       "type": {
-        "@id": "https://data.vlaanderen.be/id/concept/Connectietype/crossBorderVerbonden",
+        "@id": "https://data.vlaanderen.be/id/concept/Connectietype/grens",
         "@type": "Concept",
-        "code": "crossBorderVerbonden"
+        "voorkeursnaam": "Grens"
+        "code": "grens"
       }
     }
   ]

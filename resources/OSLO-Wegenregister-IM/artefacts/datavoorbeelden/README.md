@@ -22,11 +22,7 @@
 - Toegevoegd
 
 ### Wegknoop
-- `segment` attribuut om segmenten te linken vanuit de Wegknoop die de knoop aan elkaar hangt.
-
-### Transporteigenschap
-
-Subklasse 'Grensknoop' toegevoegd maar lijkt me niet correct eerder codelijst?
+- `beginvertakking` en `eindvertakking` attribuut om segmenten te linken vanuit de Wegknoop die de knoop aan elkaar hangt.
 
 ## Aanpassingen API responses
 
