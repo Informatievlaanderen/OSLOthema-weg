@@ -1,10 +1,11 @@
 {
+  "@context": "https://data.test-vlaanderen.be/doc/implementatiemodel/wegenregister/ontwerpstandaard/2026-09-01/context/wegenregister.jsonld",
   "@id": "https://data.vlaanderen.be/id/gelijkgrondsekruising/643556",
   "@type": "GelijkgrondseKruising",
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {
-        "@type": "GestructureerdeIdentificator", 
+        "@type": "GestructureerdeIdentificator",
         "naamruimte": "https://data.vlaanderen.be/id/gelijkgrondsekruising",
         "lokaleIdentificator": "643556",
         "versieIdentificator": "2026-09-27T13:46:14+02:00"

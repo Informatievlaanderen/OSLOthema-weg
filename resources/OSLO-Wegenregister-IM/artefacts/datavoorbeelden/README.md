@@ -33,7 +33,7 @@
 - Identificator voorzien van `@type`.
 - GestructureerdeIdentificator object correct gebruikt.
 - `@id` met URI wegsegment naar de root gebracht omdat dit in Linked Data de URI is van het hele object.
-- `wegsegmentGeometrie` -> `geometriemiddelijn` label aangepast
+- `wegsegmentGeometrie` -> `geometriemiddenlijn` label aangepast
 - `geometrieMethode` -> samengevoegd bij geometrie.
 - Alle lineaire referentie eigenschappen samengevoegd in een array `referentie` wat uit te breiden is tot het oneindige indien er eigenschappen bijkomen zonder API velden te moeten bij te maken of te breken.
 
