@@ -237,7 +237,7 @@
         "eenheid": "qudt:M"
       },
       "eigenschap": {
-        "@type": "Wegcategorietype",
+        "@type": "Wegcategorie",
         "categorie": {
           "@id": "https://data.vlaanderen.be/id/concept/Wegcategorietype/regionaleWeg",
           "@type": "Concept",
@@ -259,7 +259,7 @@
         "eenheid": "qudt:M"
       },
       "eigenschap": {
-        "@type": "Wegverhardingtype",
+        "@type": "Wegverharding",
         "wegverharding": {
           "@id": "https://data.vlaanderen.be/id/concept/Wegverhardingtype/verhard",
           "@type": "Concept",

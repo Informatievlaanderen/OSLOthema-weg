@@ -4,7 +4,7 @@
   "identificator": {
     "@type": "Identificator",
     "gestructureerdeIdentificator": {
-        "@type": "GestructureerdeIdentificator", 
+        "@type": "GestructureerdeIdentificator",
         "naamruimte": "https://data.vlaanderen.be/id/wegknoop",
         "lokaleIdentificator": "643556",
         "versieIdentificator": "2026-09-27T13:46:14+02:00"
@@ -23,7 +23,7 @@
     "code": "validatieknoop",
     "voorkeursnaam": { "@value": "Validatieknoop", "@language": "nl" }
   },
-  "segment": [
+  "beginvertakking": [
     {
         "@id": "https://data.vlaanderen.be/id/wegsegment/51613",
         "@type": "Wegsegment",
@@ -32,7 +32,9 @@
             "identificator": "51613"
         },
         "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/wegsegmenten/51613"
-    },
+    }
+  ],
+  "eindvertakking": [
     {
         "@id": "https://data.vlaanderen.be/id/wegsegment/89134",
         "@type": "Wegsegment",
@@ -43,12 +45,13 @@
         "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/wegsegmenten/89134"
     }
   ],
-  "referentie": [
+  "connectie": [
     {
-      "@type": "PuntReferentie",
-      "eigenschap": {
-        "@type": "Grensknoop",
-        "waarde": true
+      "@type": "Connectie",
+      "type": {
+        "@id": "https://data.vlaanderen.be/id/concept/Connectietype/crossBorderVerbonden",
+        "@type": "Concept",
+        "code": "crossBorderVerbonden"
       }
     }
   ]
