@@ -185,9 +185,9 @@
         "eenheid": "qudt:M"
       },
       "eigenschap": {
-        "@type": "Toegangsbeperking",
+        "@type": "Toegang",
         "type": {
-          "@id": "https://data.vlaanderen.be/id/concept/Toegangsbeperkingtype/openbareWeg",
+          "@id": "https://data.vlaanderen.be/id/concept/Toegangstype/openbareWeg",
           "@type": "Concept",
           "code": "openbareWeg",
           "voorkeursnaam": { "@value": "Openbare weg", "@language": "nl" }
@@ -366,12 +366,12 @@
   "kruising": [
     {
         "@id": "https://data.vlaanderen.be/id/gelijkgrondsekruising/2344",
-        "@type": "GelijksgrondseKruising",
+        "@type": "GelijkgrondseKruising",
         "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/gelijkgrondsekruisingen/2344"
     },
     {
         "@id": "https://data.vlaanderen.be/id/ongelijkgrondsekruising/3524",
-        "@type": "OngelijksgrondseKruising",
+        "@type": "OngelijkgrondseKruising",
         "detail": "https://api.basisregisters.staging-vlaanderen.be/v3/ongelijkgrondsekruisingen/3524"
     }
   ]
